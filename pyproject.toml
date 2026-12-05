@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etf-site-check"
+version = "0.1.0"
+description = "Check made-up ETF website files against the daily items in SEC Rule 6c-11."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["etf", "sec", "nav", "basket", "premium", "spread", "lint", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+etf-site-check = "etf_site_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/etf-site-check"
+Repository = "https://github.com/bde-labs/etf-site-check"
+Issues = "https://github.com/bde-labs/etf-site-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["etf_site_check*"]

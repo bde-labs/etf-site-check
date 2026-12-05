@@ -1,0 +1,5 @@
+[
+  {"ap_id": "AP1", "basket": [{"ticker": "AAA", "quantity": "3000"}, {"ticker": "BBB", "quantity": "1000"}, {"ticker": "CCC", "quantity": "500"}], "cash_in_lieu": [], "stated_cash_balancing_amount": "1200.00", "stated_custom": false, "sequence": 1},
+  {"ap_id": "AP2", "basket": [{"ticker": "AAA", "quantity": "3000"}, {"ticker": "BBB", "quantity": "1000"}], "cash_in_lieu": [{"ticker": "CCC", "quantity": "500"}], "stated_cash_balancing_amount": "51956.50", "stated_custom": false, "sequence": 2},
+  {"ap_id": "AP3", "basket": [{"ticker": "AAA", "quantity": "3100"}, {"ticker": "BBB", "quantity": "1000"}, {"ticker": "CCC", "quantity": "500"}], "cash_in_lieu": [], "stated_cash_balancing_amount": null, "stated_custom": false, "sequence": 3}
+]

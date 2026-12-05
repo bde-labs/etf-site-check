@@ -1,0 +1,20 @@
+{
+  "nav": "30.4413",
+  "market_price": "30.50",
+  "premium_discount": {"value": "0.19", "unit": "percent"},
+  "history_table": [
+    {"period_end": "2025-12-31", "premium_days": 130, "discount_days": 110},
+    {"period_end": "2026-03-31", "premium_days": 31, "discount_days": 29},
+    {"period_end": "2026-06-30", "premium_days": 33, "discount_days": 30},
+    {"period_end": "2026-09-30", "premium_days": 30, "discount_days": 28}
+  ],
+  "median_spread": "0.05",
+  "spread_label": "30-day median bid-ask spread",
+  "two_pct_statement": {"posted": false, "posted_date": null, "removed_date": null},
+  "daily_series": [
+    {"date": "2026-09-28", "nav": "30.25", "market_price": "30.22"},
+    {"date": "2026-09-29", "nav": "30.30", "market_price": "30.30"},
+    {"date": "2026-09-30", "nav": "30.00", "market_price": "30.05"},
+    {"date": "2026-10-01", "nav": "30.05", "market_price": "30.04"}
+  ]
+}

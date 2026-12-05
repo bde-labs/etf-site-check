@@ -1,0 +1,7 @@
+{
+  "locked": "include",
+  "crossed": "exclude",
+  "session": "regular",
+  "early_closes": ["2026-11-27"],
+  "market_price_basis": "close"
+}

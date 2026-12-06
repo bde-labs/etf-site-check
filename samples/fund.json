@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-10-02",
+  "holdings": [
+    {"ticker": "AAA", "cusip": "AAA000001", "description": "Synthetic Alpha Corp", "quantity": "30000", "price": "20.00", "weight": "39.75"},
+    {"ticker": "BBB", "cusip": "BBB000002", "description": "Synthetic Beta Inc", "quantity": "10000", "price": "40.25", "weight": "26.67"},
+    {"ticker": "CCC", "cusip": "CCC000003", "description": "Synthetic Gamma Ltd", "quantity": "5000", "price": "101.37", "weight": "33.58"}
+  ],
+  "cash": "15000.25",
+  "accrued_income": "300.00",
+  "accrued_expenses": "2585.00",
+  "shares_outstanding": "50000",
+  "nav_decimals": 4,
+  "creation_unit_shares": "5000"
+}

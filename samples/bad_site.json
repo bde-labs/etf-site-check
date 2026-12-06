@@ -1,0 +1,27 @@
+{
+  "nav": "30.4400",
+  "market_price": "30.50",
+  "premium_discount": {"value": "0.06", "unit": "dollars"},
+  "history_table": [
+    {"period_end": "2025-12-31", "premium_days": 130, "discount_days": 110},
+    {"period_end": "2026-03-31", "premium_days": 31, "discount_days": 29},
+    {"period_end": "2026-06-30", "premium_days": 33, "discount_days": 30}
+  ],
+  "median_spread": "0.07",
+  "spread_label": "median bid-ask spread",
+  "two_pct_statement": {"posted": false, "posted_date": null, "removed_date": null},
+  "daily_series": [
+    {"date": "2026-09-14", "nav": "30.00", "market_price": "30.01"},
+    {"date": "2026-09-15", "nav": "30.00", "market_price": "30.01"},
+    {"date": "2026-09-16", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-17", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-18", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-21", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-22", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-23", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-24", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-25", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-28", "nav": "30.00", "market_price": "30.70"},
+    {"date": "2026-09-29", "nav": "30.00", "market_price": "30.01"}
+  ]
+}
